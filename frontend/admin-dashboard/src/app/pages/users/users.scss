@@ -1,0 +1,29 @@
+.user-container { padding:30px; font-family:Poppins; }
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 20px rgba(0,0,0,.1);
+}
+
+th,td{
+  padding:14px;
+  text-align:left;
+  border-bottom:1px solid #eaeaea;
+  font-size:15px;
+}
+
+tr:hover { background:#f6f6f6; }
+
+.tag{
+  padding:5px 10px;
+  border-radius:5px;
+  font-size:13px;
+  color:white;
+}
+
+.tag.active   { background:#28a745; }
+.tag.inactive { background:#ff4d4d; }

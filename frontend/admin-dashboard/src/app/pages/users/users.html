@@ -1,0 +1,23 @@
+<div class="user-container">
+  <h2>Users Management</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let u of users">
+        <td>{{ u.name }}</td>
+        <td>{{ u.email }}</td>
+        <td>{{ u.role }}</td>
+        <td><span class="tag" [class.active]="u.status=='active'">{{ u.status }}</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>

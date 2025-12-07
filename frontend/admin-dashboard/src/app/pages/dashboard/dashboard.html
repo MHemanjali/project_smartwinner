@@ -1,0 +1,26 @@
+<div class="dash-container">
+
+  <h2>📊 Admin Analytics Dashboard</h2>
+
+  <div class="stats-cards">
+    <div class="card"> <h1>{{ stats.activeUsers }}</h1> <p>Active Users</p> </div>
+    <div class="card"> <h1>{{ stats.newUsers }}</h1> <p>New This Week</p> </div>
+    <div class="card"> <h1>₹{{ stats.sales }}</h1> <p>Total Sales</p> </div>
+  </div>
+
+  <!-- 🔥 CHARTS ROW -->
+  <div class="chart-row">
+
+    <div class="chart-box">
+      <h3>👥 Users Analytics</h3>
+      <canvas id="userChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <h3>💰 Sales Chart</h3>
+      <canvas id="salesChart"></canvas>
+    </div>
+
+  </div>
+
+</div>

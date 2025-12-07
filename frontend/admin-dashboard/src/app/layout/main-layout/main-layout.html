@@ -1,0 +1,12 @@
+<nav class="navbar">
+    <div class="left">
+        <a routerLink="/dashboard" routerLinkActive="active">📊 Dashboard</a>
+        <a *ngIf="isAdmin()" routerLink="/users" routerLinkActive="active">👥 Users</a>
+    </div>
+
+    <div class="right">
+        <button (click)="logout()">🚪 Logout</button>
+    </div>
+</nav>
+
+<router-outlet></router-outlet>
